@@ -1,0 +1,203 @@
+{
+  "FormatVersion": 1,
+  "Id": "high_halls_atlas",
+  "Name": "High Halls Atlas",
+  "Author": "Challenge Forge",
+  "Description": "Test odası. Dalga sekmesini seç ve Test Play üzerine sağ tıkla.",
+  "ArenaId": "high_halls_forum",
+  "ArenaSceneName": "Hang_04",
+  "HeroStart": {
+    "X": 19.5,
+    "Y": 5.3,
+    "FacingRight": true
+  },
+  "RecommendedLoadout": {
+    "Enabled": true,
+    "NeedleLevel": 4,
+    "ToolDamageLevel": 4,
+    "ToolCapacityLevel": 4
+  },
+  "Waves": [
+    {
+      "Spawns": [
+        {
+          "JournalId": "Slab Fly Mid",
+          "DisplayName": "Slab Fly Mid",
+          "DonorScene": "Slab_13",
+          "SourceObjectName": "Slab Fly Mid",
+          "X": 24,
+          "Y": 9,
+          "Delay": 0,
+          "PositionStep": 0.5,
+          "EntranceTime": 1,
+          "SpawnStyle": 0,
+          "FacingRight": false,
+          "HpMultiplier": 1,
+          "IsVoid": false
+        },
+        {
+          "JournalId": "Slab Fly Large",
+          "DisplayName": "Slab Fly Large",
+          "DonorScene": "Bone_East_04c",
+          "SourceObjectName": "Slab Fly Large Cage",
+          "X": 32,
+          "Y": 9,
+          "Delay": 0,
+          "PositionStep": 0.5,
+          "EntranceTime": 1,
+          "SpawnStyle": 0,
+          "FacingRight": false,
+          "HpMultiplier": 1,
+          "IsVoid": false
+        },
+        {
+          "JournalId": "Slab Prisoner Fly New",
+          "DisplayName": "Slab Prisoner Fly New",
+          "DonorScene": "Slab_14",
+          "SourceObjectName": "Slab Prisoner Fly New",
+          "X": 40,
+          "Y": 9,
+          "Delay": 0,
+          "PositionStep": 0.5,
+          "EntranceTime": 1,
+          "SpawnStyle": 0,
+          "FacingRight": false,
+          "HpMultiplier": 1,
+          "IsVoid": false
+        }
+      ]
+    },
+    {
+      "Spawns": [
+        {
+          "JournalId": "Bone Hunter",
+          "DisplayName": "Bone Hunter",
+          "DonorScene": "Bone_East_16",
+          "SourceObjectName": "Bone Hunter",
+          "X": 24,
+          "Y": 5.35,
+          "Delay": 0,
+          "PositionStep": 0.5,
+          "EntranceTime": 1,
+          "SpawnStyle": 0,
+          "FacingRight": false,
+          "HpMultiplier": 1,
+          "IsVoid": false
+        },
+        {
+          "JournalId": "Bone Hunter Fly",
+          "DisplayName": "Bone Hunter Fly",
+          "DonorScene": "Bone_East_04c",
+          "SourceObjectName": "Bone Hunter Fly",
+          "X": 32,
+          "Y": 9,
+          "Delay": 0,
+          "PositionStep": 0.5,
+          "EntranceTime": 1,
+          "SpawnStyle": 0,
+          "FacingRight": false,
+          "HpMultiplier": 1,
+          "IsVoid": false
+        },
+        {
+          "JournalId": "Pilgrim Moss Spitter",
+          "DisplayName": "Pilgrim Moss Spitter",
+          "DonorScene": "Crawl_06",
+          "SourceObjectName": "Pilgrim Moss Spitter",
+          "X": 40,
+          "Y": 5.35,
+          "Delay": 0,
+          "PositionStep": 0.5,
+          "EntranceTime": 1,
+          "SpawnStyle": 0,
+          "FacingRight": false,
+          "HpMultiplier": 1,
+          "IsVoid": false
+        }
+      ]
+    },
+    {
+      "Spawns": [
+        {
+          "JournalId": "Song Heavy Sentry",
+          "DisplayName": "Song Heavy Sentry",
+          "DonorScene": "Hang_04",
+          "SourceObjectName": "Song Heavy Sentry",
+          "X": 34,
+          "Y": 5.35,
+          "Delay": 0,
+          "PositionStep": 0.5,
+          "EntranceTime": 1,
+          "SpawnStyle": 0,
+          "FacingRight": false,
+          "HpMultiplier": 1,
+          "IsVoid": false
+        }
+      ]
+    },
+    {
+      "Spawns": [
+        {
+          "JournalId": "Song Pilgrim 03",
+          "DisplayName": "Song Pilgrim 03",
+          "DonorScene": "Slab_01",
+          "SourceObjectName": "Song Pilgrim 03",
+          "X": 24,
+          "Y": 5.35,
+          "Delay": 0,
+          "PositionStep": 0.5,
+          "EntranceTime": 1,
+          "SpawnStyle": 0,
+          "FacingRight": false,
+          "HpMultiplier": 1,
+          "IsVoid": false
+        },
+        {
+          "JournalId": "Pilgrim 03 Song",
+          "DisplayName": "Choir Bellbearer",
+          "DonorScene": "Song_14",
+          "SourceObjectName": "Pilgrim 03 Song",
+          "X": 29.33,
+          "Y": 5.35,
+          "Delay": 0,
+          "PositionStep": 0.5,
+          "EntranceTime": 1,
+          "SpawnStyle": 0,
+          "FacingRight": false,
+          "HpMultiplier": 1,
+          "IsVoid": false
+        },
+        {
+          "JournalId": "Song Handmaiden",
+          "DisplayName": "Song Handmaiden",
+          "DonorScene": "Hang_14",
+          "SourceObjectName": "Song Handmaiden (6)",
+          "X": 34.67,
+          "Y": 5.35,
+          "Delay": 0,
+          "PositionStep": 0.5,
+          "EntranceTime": 1,
+          "SpawnStyle": 0,
+          "FacingRight": false,
+          "HpMultiplier": 1,
+          "IsVoid": false
+        },
+        {
+          "JournalId": "Song Pilgrim Maestro",
+          "DisplayName": "Song Pilgrim Maestro",
+          "DonorScene": "Hang_02",
+          "SourceObjectName": "Song Pilgrim Maestro",
+          "X": 40,
+          "Y": 5.35,
+          "Delay": 0,
+          "PositionStep": 0.5,
+          "EntranceTime": 1,
+          "SpawnStyle": 0,
+          "FacingRight": false,
+          "HpMultiplier": 1,
+          "IsVoid": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "FormatVersion": 1,
+  "Id": "yonca_ve_cark",
+  "Name": "Yonca ve Çark",
+  "Author": "Challenge Forge",
+  "Description": "Önce Yonca Dansçıları, ardından beyaz Cloverstag ve son olarak Cogwork Dancers. Her çift tek bir karşılaşma sayılır.",
+  "ArenaId": "high_halls_forum",
+  "ArenaSceneName": "Hang_04",
+  "HeroStart": { "X": 19.5, "Y": 5.3, "FacingRight": true },
+  "RecommendedLoadout": {
+    "Enabled": true,
+    "NeedleLevel": 4,
+    "ToolDamageLevel": 4,
+    "ToolCapacityLevel": 4
+  },
+  "Waves": [
+    {
+      "Spawns": [
+        {
+          "JournalId": "Clover Dancer",
+          "DisplayName": "Clover Dancers",
+          "DonorScene": "Clover_10",
+          "SourceObjectName": "Dancer Control",
+          "X": 31.5,
+          "Y": 5.3,
+          "FormationWidth": 16,
+          "HpMultiplier": 0.75,
+          "Delay": 0.5,
+          "FacingRight": true,
+          "SpawnStyle": 0,
+          "IsVoid": false
+        }
+      ]
+    },
+    {
+      "Spawns": [
+        {
+          "JournalId": "Cloverstag White",
+          "DisplayName": "White Cloverstag",
+          "DonorScene": "Clover_19",
+          "SourceObjectName": "Cloverstag White Boss",
+          "X": 31.5,
+          "Y": 6.9,
+          "FormationWidth": 19,
+          "HpMultiplier": 1,
+          "Delay": 0.8,
+          "FacingRight": false,
+          "SpawnStyle": 0,
+          "IsVoid": false
+        }
+      ]
+    },
+    {
+      "Spawns": [
+        {
+          "JournalId": "Cogwork Dancers",
+          "DisplayName": "Cogwork Dancers",
+          "DonorScene": "Cog_Dancers_boss",
+          "SourceObjectName": "Dancer Control",
+          "X": 31.5,
+          "Y": 5.3,
+          "FormationWidth": 19,
+          "HpMultiplier": 1,
+          "Delay": 1,
+          "FacingRight": true,
+          "SpawnStyle": 0,
+          "IsVoid": false
+        }
+      ]
+    }
+  ]
+}
