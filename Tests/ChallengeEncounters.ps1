@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 param(
     [string]$PluginPath = "$PSScriptRoot/../bin/Release/netstandard2.1/SilkSongGodHome.dll",
     [string]$ChallengePath = "$PSScriptRoot/Fixtures/yonca_ve_cark.json",

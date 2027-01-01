@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 namespace SilkSongGodHome.Challenge
 {
     // A cancelled edit must leave the original wave and its ordering untouched.

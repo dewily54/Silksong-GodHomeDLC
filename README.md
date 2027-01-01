@@ -136,13 +136,19 @@ Both packages include the Godhome battle theme, transition effects, and bell sou
 
 The embedded transition bundle supports Windows Direct3D 11 and 12. If unavailable, the mod uses local Hollow Knight effects where possible, or a white flash and bell sound.
 
-## Credits and licenses
+## License and source code
+
+Copyright © 2026 dewily54. The original mod code and challenge definitions are available under the [Mozilla Public License 2.0](LICENSE). See [NOTICE.md](NOTICE.md) for the scope, asset exclusions and source distribution details.
+
+For packaged builds, the matching `SilkSongGodHome-<version>-Source.zip` contains the source code without the separately licensed media. Keep the [third-party notices](THIRD-PARTY-NOTICES.txt) with redistributed copies.
+
+## Credits and third-party licenses
 
 Thanks to **passionsugar**, creator of [The Loom of Recollection](https://www.nexusmods.com/hollowknightsilksong/mods/1458), **TwilightLZH**, and the other contributors. GodHome DLC uses the boss entrance data and Pantheon I–IV lineups from [their v0.25.1 project](https://github.com/passionsugar/silksong-godhome/tree/v0.25.1) and adapts parts of its boss logic, hot springs, roof mechanisms, and statue camera.
 
 - The battle track `godhome.mp3` and transition bundle came from The Loom of Recollection. The original project credits Suno for music generation. The transition effects and sounds come from Team Cherry’s *Hollow Knight*.
-- Original software from The Loom of Recollection © 2026 passionsugar, [MIT](https://github.com/passionsugar/silksong-godhome/blob/v0.25.1/LICENSE). See [LICENSE.txt](LICENSE.txt) for the full notice.
-- [UnitySceneRepacker for Silksong](https://github.com/jakobhellermann/silksongmod-UnitySceneRepacker) and [unity-scene-repacker](https://github.com/jakobhellermann/unity-scene-repacker) by Jakob Hellermann. The core library's MIT notice is in [LICENSE.txt](LICENSE.txt).
+- Original software from The Loom of Recollection © 2026 passionsugar, [MIT](https://github.com/passionsugar/silksong-godhome/blob/v0.25.1/LICENSE). See [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) for the full notice.
+- [UnitySceneRepacker for Silksong](https://github.com/jakobhellermann/silksongmod-UnitySceneRepacker) and [unity-scene-repacker](https://github.com/jakobhellermann/unity-scene-repacker) by Jakob Hellermann. The core library's MIT notice is in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 - Thanks to [BepInEx](https://github.com/BepInEx/BepInEx), [Harmony](https://github.com/pardeike/Harmony), and the Hollow Knight modding community.
 - Hollow Knight, Silksong and their game assets belong to Team Cherry.
 

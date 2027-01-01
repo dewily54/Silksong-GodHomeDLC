@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 using BepInEx;
 using BepInEx.Configuration;
 using BepInEx.Logging;

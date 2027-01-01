@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MPL-2.0
 using System.IO;
 using SilkSongGodHome.Data;
 using SilkSongGodHome.Util;

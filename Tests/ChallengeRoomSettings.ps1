@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 param([string]$PluginPath = "$PSScriptRoot/../bin/Release/netstandard2.1/SilkSongGodHome.dll")
 $ErrorActionPreference = 'Stop'
 $plugin = [System.Reflection.Assembly]::LoadFrom((Resolve-Path -LiteralPath $PluginPath).Path)
