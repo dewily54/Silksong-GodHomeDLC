@@ -1,12 +1,23 @@
 # Silksong Godhome
 
-**Version 2.1.6** · Windows PC · BepInEx 5 (Mono, x64)
+**Version 2.1.6** · Windows PC · BepInEx 5 (Mono, x64) · **[Nexus Mods](https://www.nexusmods.com/hollowknightsilksong/mods/1631)**
 
 Practice a single boss, take on six Pantheons, or build your own wave battles in *Hollow Knight: Silksong*. Start a dedicated **GODHOME** save to jump straight into combat with Hornet's abilities, Crests, and tools unlocked.
 
 > **Spoiler warning** — The Hall of Gods and the challenge editor reveal enemies and bosses from later in the game.
 
 ![Silksong main menu with the golden Godhome background](docs/screenshots/main-menu.webp)
+
+## Packages
+
+Choose one ZIP for version 2.1.6. Both include the mod, six example challenges, the source archive and license notices.
+
+| Download | When to choose it |
+| --- | --- |
+| **[Full — Main download](https://github.com/dewily54/Silksong-GodHomeDLC/releases/download/v2.1.6/SilkSongGodHome-2.1.6-Full.zip)** | Recommended for most players. Includes UnitySceneRepacker 0.3.0 for the optional Hollow Knight rooms. |
+| [Core](https://github.com/dewily54/Silksong-GodHomeDLC/releases/download/v2.1.6/SilkSongGodHome-2.1.6-Core.zip) | Choose this if you already have UnitySceneRepacker or only use the Silksong sanctuary. |
+
+[Installation instructions](#installation-from-a-release-zip) · [All files on Nexus Mods](https://www.nexusmods.com/hollowknightsilksong/mods/1631?tab=files)
 
 ## Building 2.1.6 from source
 
