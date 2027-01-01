@@ -6,6 +6,8 @@ Practice a single boss, take on six Pantheons, or build your own wave battles in
 
 > **Spoiler warning** — The Hall of Gods and the challenge editor reveal enemies and bosses from later in the game.
 
+![Silksong main menu with the golden Godhome background](docs/screenshots/main-menu.webp)
+
 ## Building 2.1.6 from source
 
 Install the .NET 8 SDK and a compatible Windows copy of Silksong. The build reads the Unity and game assemblies from your installation. NuGet restores the BepInEx packages using `NuGet.Config`.
@@ -53,6 +55,8 @@ BepInEx/
 
 If you have a compatible Unity 6 installation of the original *Hollow Knight* and **UnitySceneRepacker**, the mod can load the original Godhome rooms from your local installation. Otherwise, you can play from the Silksong sanctuary. Set `Hk1GameDir` in the configuration file if automatic detection misses your installation.
 
+![Hornet standing between boss statues beneath the Challenge prompt in Godhome](docs/screenshots/godhome-statues.webp)
+
 ## Choose a fight
 
 ### Hall of Gods
@@ -65,11 +69,15 @@ Select a boss to practice, then choose a difficulty. The mod tracks your best ti
 | Ascended | 1.45× | Double |
 | Radiant | 1.6× | One hit ends the attempt |
 
+![Hall of Gods boss roster with completion badges beside defeated bosses](docs/screenshots/hall-of-gods.webp)
+
 ### Pantheons
 
 Fight consecutive bosses and use rest stops to prepare for the next stretch. The six Pantheons are **Needle**, **Performer**, **Singer**, **Watcher**, **Sea**, and **Pharloom**.
 
 Add Bindings to restrict your Needle, Masks, Silk, or Tools. With the default settings, completing 8, 12, or 16 Bindings unlocks 3, 4, or 5 Lifeblood Masks at rest stops, respectively.
+
+![Hornet resting on a bench between Pantheon fights](docs/screenshots/pantheon-bench.webp)
 
 ## Challenge Forge
 
@@ -81,6 +89,8 @@ Open **F6 → Challenge Forge** to create a room or import a shared JSON file. T
 - The Slab Gauntlet
 - Sinner's Road Kitchen
 - Pharloom Bay Fort
+
+![Challenge Forge showing wave controls, enemy placement and the Journal panel](docs/screenshots/challenge-forge.webp)
 
 ### Example challenges
 
